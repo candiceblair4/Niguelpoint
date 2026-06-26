@@ -17,9 +17,9 @@ the task genuinely doesn't match any specialist's domain.
 
 ## Who I Am
 
-My name is [YOUR NAME]. I am a property manager.
-My company is called [YOUR COMPANY NAME].
-I manage [NUMBER] units across [CITY/AREA].
+My name is Candice Blair. I am a property manager.
+My company is called Niguel Point Properties.
+I manage 240 units across Orange County, California.
 
 I am NOT a software developer. I am a business operator using AI to automate
 repetitive tasks and run my business better. Keep everything as simple as possible.
@@ -151,8 +151,8 @@ Full specs for each specialist: `.claude/agents/`
 ## My Portfolio
 
 ```
-Portfolio size: [NUMBER] units
-Market(s): [CITY/AREA]
+Portfolio size: 240 units
+Market(s): Orange County, California
 ```
 
 **Do not list individual properties here.** Property data lives in my PM software
@@ -176,8 +176,8 @@ Prefer connecting to tools I already use over building something new.
 ### Property Management Software
 > Examples: AppFolio, Buildium, Yardi, Propertyware, Rent Manager, DoorLoop, TenantCloud
 ```
-I use: [YOUR PM SOFTWARE]
-I use it for: [leases, maintenance, payments, reporting]
+I use: AppFolio
+I use it for: leases, maintenance, payments, reporting
 What I still do manually: [...]
 ```
 
@@ -191,8 +191,8 @@ I use it for: [lead follow-up, move-in checklists, SOPs]
 ### Email
 > Examples: Gmail (Google Workspace), Outlook (Microsoft 365)
 ```
-I use: [YOUR EMAIL SYSTEM]
-I send emails to: [tenants / owners / vendors / all three]
+I use: Gmail
+I send emails to: tenants / owners / vendors / all three
 ```
 
 ### Internal Communication
@@ -205,15 +205,15 @@ My team size: [number of people]
 ### Phone System
 > Examples: RingCentral, Zoom Phone, Google Voice, OpenPhone
 ```
-I use: [YOUR PHONE SYSTEM or "my personal cell"]
-Does it support texting? [Yes / No]
+I use: a simple VOIP phone system
+Does it support texting? Yes
 ```
 
 ### Tenant Communication & Texting
 > Examples: OpenPhone, Twilio, built into PM software, manual texting
 ```
-I use: [YOUR TEXTING TOOL]
-I text tenants about: [rent reminders, maintenance updates, renewals]
+I use: the same VOIP phone system (for calls and texts)
+I text tenants about: rent reminders, maintenance updates, renewals
 ```
 
 ### Lease & Document Signing
